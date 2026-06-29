@@ -1,0 +1,9 @@
+dashscope
+numpy
+openai
+openpyxl
+pandas
+playwright
+psycopg2-binary
+py2neo
+requests

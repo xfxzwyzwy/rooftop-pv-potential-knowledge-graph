@@ -1,0 +1,19 @@
+"""
+Automatically generated Calculator for {paper_id}
+Contains PV model functions based on formulas from the PDF
+Generated at: {timestamp}
+"""
+
+
+# 导入共用基础
+from src.utils.calculator_base import register_operator, register_name_mapping
+
+
+# 统一导入所需模块
+from typing import Union
+from math import sin, cos, radians, pi, tan, exp, log
+
+
+# ========== 光伏模型函数 ==========
+
+{functions}

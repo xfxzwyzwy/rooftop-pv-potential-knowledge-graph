@@ -1,0 +1,30 @@
+"""
+[算子功能简述]
+[方法来源/数据来源]
+Generated at: YYYY-MM-DD
+"""
+from src.utils.calculator_base import register_operator, register_name_mapping
+# from typing import Union, Tuple, Optional
+
+# ── 私有辅助函数（可选）───────────────────────────────────
+def _helper_function():
+    """内部工具函数，不对外暴露，不注册为算子。"""
+    ...
+
+# ── 核心算子函数 ────────────────────────────────────────
+@register_operator
+def [query|calculate]_[指标名]_[based_on_方法/数据源](
+        param_1: type = default_1,
+) -> return_type:
+    """
+    功能描述：
+    参数说明：param_1: [含义]，单位：[单位]（必需参数 / 默认 'xxx'）
+    返回值说明：return_var: [含义]，单位：[单位]
+    """
+    # 1. 入参日志
+    # 2. 入参校验
+    # 3. 核心逻辑
+    # 4. 返回
+
+# ── 注册名称映射 ─────────────────────────────────────────
+register_name_mapping("函数名", "函数名")

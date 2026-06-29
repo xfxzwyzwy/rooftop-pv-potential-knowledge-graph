@@ -1,0 +1,45 @@
+你是一个代码分析专家。请分析以下 Python 代码文件，提取带有 @register_operator 装饰器的函数信息。
+
+代码文件内容：
+```python
+{code_content}
+```
+
+请按以下 JSON 格式返回提取的信息（只返回JSON，不要有任何其他内容）：
+
+{{
+    "functions": [
+        {{
+            "function_name": "函数名",
+            "description": "函数的功能描述（从docstring第一段提取，简洁明了）",
+            "input_parameters": [
+                {{
+                    "param_name_code": "代码中的参数名（使用代码中实际的英文参数名）",
+                    "param_name_chinese": "参数的中文名称",
+                    "param_description": "参数的详细说明（除默认值、单位以外的内容，是对参数名称的扩展解释）",
+                    "param_unit": "参数单位（如：m²、kW、%等，如无单位则为空字符串）",
+                    "param_default_value": "参数默认值（如代码中有默认值则提取，否则为null）"
+                }}
+            ],
+            "output_parameters": [
+                {{
+                    "param_name_code": "返回值在代码中的变量名（使用代码中实际的英文参数名）",
+                    "param_name_chinese": "返回值的中文名称",
+                    "param_description": "返回值的详细说明",
+                    "param_unit": "返回值单位（如无单位则为空字符串）"
+                }}
+            ]
+        }}
+    ]
+}}
+
+注意事项：
+1. 只提取带有 @register_operator 装饰器的函数
+2. 函数描述要简洁，提取 docstring 中"功能描述"部分的核心内容
+3. 参数的中文名称和详细说明从 docstring 的"参数说明"部分提取，但 param_name_code 必须使用代码中实际的英文参数名
+4. 输出参数从"返回值说明"部分提取
+5. 如果某个函数没有输出参数，output_parameters 可以为空列表
+6. 参数单位要从参数说明中识别并提取（如"面积(m²)"中的"m²"）
+7. 参数默认值要从函数签名中提取（如 def func(a=10) 中的 10）
+8. 输出参数的 param_name_code 通常为空字符串（除非函数中有明确的变量名）
+9. 确保返回的是合法的 JSON 格式

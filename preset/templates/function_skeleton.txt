@@ -1,0 +1,18 @@
+@register_operator
+def {function_name}({parameters}):
+    """
+    功能描述：
+        {model_name}的计算函数（实现待填充）
+
+    参数说明：
+{param_docs}
+
+    返回值说明：
+        计算结果（类型和单位待确定）
+    """
+    # TODO: 实现待填充 - Step 3.2 将基于PDF生成具体实现
+    pass
+
+
+# 注册名称映射
+register_name_mapping("{function_name}", "{function_name}")

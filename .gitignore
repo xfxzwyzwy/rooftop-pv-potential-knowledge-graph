@@ -1,0 +1,49 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local IDE and OS files
+.agents/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+config.py
+config.local.py
+config.private*.py
+
+# Runtime outputs and generated artifacts
+output/
+data/output/
+*.log
+
+# Large or non-source data that should be distributed separately
+data/postgis/
+*.rar
+
+# Copyright-sensitive input papers and generated RAG source PDFs
+data/input/papers/
+data/basic/RAGFlow/
+
+# Temporary lock/copy files
+*.lock
+*.sr.lock
+* - 副本.*
+~$*
