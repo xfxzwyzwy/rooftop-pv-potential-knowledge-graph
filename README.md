@@ -22,7 +22,7 @@ Together, these components enable natural-language interaction, literature-based
 - `src/utils/`: shared utilities for graph operations, embedding generation, entity processing, path management, and result visualization.
 - `preset/`: executable query and calculation operators used by the OCG.
 - `prompts/`: prompt templates used for literature summarization, information extraction, keyword matching, and answer generation.
-- `data/`: local data directory. Large files, generated outputs, and copyright-sensitive source PDFs are excluded from normal Git tracking by `.gitignore`.
+- `data/`: local data directory. Source papers for KDL construction should be placed under `data/input/papers/`; large files, generated outputs, and paper PDFs are excluded from normal Git tracking by `.gitignore`.
 
 ## Environment Requirements
 
@@ -68,7 +68,7 @@ This script imports the predefined entity-relation file `data/preset/preset_ER.t
 
 ### 2. Construct the KDL from literature
 
-Specify the target PDF filename in `kg_Construction_main.py`. The PDF should be placed under the local input-paper directory configured in `config.py`.
+Specify the target PDF filename in `kg_Construction_main.py`. The PDF should be placed under `data/input/papers/`, which corresponds to the local input-paper directory configured by `src/utils/path_utils.py`.
 
 ```bash
 python kg_Construction_main.py

@@ -5,7 +5,7 @@ Some local files in this project are too large, generated, or potentially copyri
 ## Excluded by `.gitignore`
 
 - `data/postgis/`: large geospatial datasets and archives. This folder is about 10 GB locally, and several files exceed GitHub's normal 100 MB per-file limit.
-- `data/input/papers/`: source article PDFs. Confirm copyright and redistribution permissions before public release.
+- `data/input/papers/`: local source article PDFs used by `kg_Construction_main.py`. The directory is kept in the repository through a README file, but PDF contents are ignored by Git.
 - `data/basic/RAGFlow/`: source PDFs used for retrieval or reference. Confirm redistribution permissions before public release.
 - `data/output/` and `output/`: generated run outputs.
 

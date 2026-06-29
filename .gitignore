@@ -39,7 +39,8 @@ data/postgis/
 *.rar
 
 # Copyright-sensitive input papers and generated RAG source PDFs
-data/input/papers/
+data/input/papers/*
+!data/input/papers/README.md
 data/basic/RAGFlow/
 
 # Temporary lock/copy files
